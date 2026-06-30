@@ -1,0 +1,17 @@
+path: D:/tiling/soda_a_tiled_equal_4_4_10_overlap  # dataset root dir (relative to training script location)
+train: images/train
+val: images/val
+
+nc: 10
+# Classes dictionary matching the code mapping
+names:
+  0: airplane
+  1: helicopter
+  2: small-vehicle
+  3: large-vehicle
+  4: ship
+  5: container
+  6: storage-tank
+  7: swimming-pool
+  8: windmill
+  9: ignore
